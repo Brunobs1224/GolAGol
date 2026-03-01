@@ -1,0 +1,35 @@
+body{
+    background-image: url("/abstract-offline-twitch-banner/4033740.jpg");
+}
+.titulocontainer{
+    text-align: center;
+    border-radius: 50px;
+    font-size: clamp(30px, 3vw, 50px);
+    padding: 0px;
+    border: 0px;
+    height: clamp(90px, 8vh, 180px)
+}
+#title{
+    color: white;
+}
+#canvascontainer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+#canvas{
+    background-color: black;
+    width: clamp(700px, 80vw, 900px);
+    height: clamp(400px, 60vh, 515px);
+}
+#canvascontainer button{
+    display: block;
+}
+#button{
+    width: clamp(50px, 15vw, 100px);
+    height: clamp(20px, 5vh, 150px);
+    background-color:brown;
+    border-radius: 50px;
+    font-weight: 800;
+}
