@@ -44,15 +44,22 @@ function loop(){
 
     gamepronto.clearRect(0, 0, game.width, game.height);
 
+    positionarcx += velocidadearcx
+    positionarcy += velocidadearcy
+
     if (teclas.has("ArrowUp")) barra2y -= 10;
     if (teclas.has("ArrowDown")) barra2y += 10;
     if (teclas.has("KeyW")) barra1y -= 10;
     if (teclas.has("KeyS")) barra1y += 10;
 
+    if (barra1y < 0){barra1y = 0};
+    if (barra1y+barra1Height > game.height){barra1y = game.height - barra1Height};
+    if (barra2y < 0){barra2y = 0};
+    if (barra2y+barra2Height > game.height){barra2y = game.height - barra2Height};
+
     gamepronto.beginPath();
-    gamepronto.fillStyle = "white";
+    gamepronto.fillStyle = "blue";
     gamepronto.arc(positionarcx, positionarcy, 10, 0, Math.PI*2);
-    gamepronto.fillStyle = "white";
     gamepronto.fill();
 
 
